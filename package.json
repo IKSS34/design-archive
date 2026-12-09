@@ -1,0 +1,26 @@
+{
+  "name": "design-archive",
+  "version": "1.0.0",
+  "description": "Open-source, community-curated directory of design studios, branding case studies, type foundries, and web design references.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-bundle.mjs",
+    "stats": "node scripts/stats.mjs",
+    "check": "npm run validate && npm run build"
+  },
+  "keywords": [
+    "design",
+    "directory",
+    "branding",
+    "typography",
+    "foundries",
+    "web-design",
+    "curated-list",
+    "open-source"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Design Archive Dataset",
+  "description": "Schema for curated open-source design resources in data/links.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "url",
+      "channel",
+      "addedAt"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 8,
+        "description": "Unique identifier (UUID v4 recommended)"
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "description": "Human-readable title of the design studio, project, foundry, or resource"
+      },
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Canonical URL without tracking parameters"
+      },
+      "channel": {
+        "type": "string",
+        "enum": [
+          "books",
+          "branding",
+          "foundries",
+          "instagram",
+          "mockups",
+          "photography",
+          "posters",
+          "resources",
+          "studios",
+          "typography",
+          "vintage",
+          "web-design"
+        ],
+        "description": "Category slug"
+      },
+      "addedAt": {
+        "type": "string",
+        "format": "date-time",
+        "description": "ISO 8601 timestamp when the entry was curated"
+      }
+    }
+  }
+}

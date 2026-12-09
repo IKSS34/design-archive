@@ -1,0 +1,19 @@
+name: Bug Report
+description: Report a broken link, UI issue, or validation script bug.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      placeholder: Describe the issue or broken resource link.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: 1. Open index.html...
+    validations:
+      required: false

@@ -1,0 +1,46 @@
+name: Submit a Design Resource
+description: Suggest a design studio, branding case study, type foundry, or tool to add to Design Archive.
+title: "[Resource] "
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Resource Title
+      placeholder: e.g. Klim Type Foundry
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+      description: Please provide the clean URL without tracking parameters (no utm_*, fbclid, etc.).
+      placeholder: https://klim.co.nz/
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Category
+      options:
+        - books
+        - branding
+        - foundries
+        - instagram
+        - mockups
+        - photography
+        - posters
+        - resources
+        - studios
+        - typography
+        - vintage
+        - web-design
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Why is this worth curating?
+      placeholder: Brief context on what makes this reference notable.
+    validations:
+      required: false
